@@ -1,10 +1,10 @@
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
 service_tier = "fast"
 model_reasoning_effort = "high"
 
 [tui]
 theme = "dracula"
-animations = false
+animations = true
 notifications = false
 show_tooltips = false
 status_line = ["model-with-reasoning", "context-used", "total-input-tokens", "total-output-tokens"]
@@ -35,7 +35,7 @@ args = [
   "-y",
   "chrome-devtools-mcp@latest",
   #"--headless",
-  "--viewport=1920x1080",
+  #"--viewport=1920x1080",
   "--chrome-arg=--disable-features=LocalNetworkAccessChecks"
 ]
 enabled = true

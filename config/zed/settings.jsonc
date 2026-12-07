@@ -75,7 +75,7 @@
     "**/*uv.lock",
     "**/*node_modules",
     "**/*package-lock.json",
-    "**/*dist",
+    //"**/*dist",
     "**/*target",
     "**/*.nuxt",
     "**/*.classpath",
@@ -94,7 +94,10 @@
     "**/.mvn",
     "**/.codex",
     "**/.DS_Store",
-    "**/.playwright-cli"
+    "**/.playwright-cli",
+    "**/test-results",
+    "**/playwright",
+    "**/playwright-report",
   ],
   "file_types": {
     "XML": ["poml"],
